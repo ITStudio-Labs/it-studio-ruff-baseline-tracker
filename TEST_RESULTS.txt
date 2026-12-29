@@ -1,0 +1,7 @@
+test_multiset (test_core.Test.test_multiset) ... ok
+test_removed (test_core.Test.test_removed) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.001s
+
+OK
